@@ -7,7 +7,7 @@ description: Use when starting a session, deciding which framework skill applies
 
 ## Overview
 
-This repository is a skills library that implements the [AI Development Framework V2](../../docs/framework.md). Each skill under `skills/` encodes one phase of the pipeline that turns a stakeholder request into a shipped pull request. **This meta-skill is the dispatcher**: it identifies which framework skill applies to the user's current intent, sequences them when a feature spans multiple phases, and enforces the operating behaviors every skill shares.
+This repository is a skills library that implements the [AI Development Framework V2](https://github.com/el-frontend/software-engineering-skills/blob/main/docs/framework.md). Each skill under `skills/` encodes one phase of the pipeline that turns a stakeholder request into a shipped pull request. **This meta-skill is the dispatcher**: it identifies which framework skill applies to the user's current intent, sequences them when a feature spans multiple phases, and enforces the operating behaviors every skill shares.
 
 Read this skill first when:
 - The user describes a goal but does not name a skill.
@@ -152,11 +152,11 @@ The artifact paths are canonical because the downstream skills rely on them. Do 
 
 | Phase | Skill | One-line summary | Output artifact | Pass threshold |
 |-------|-------|------------------|-----------------|----------------|
-| 1 | [ai-driven-prd](../ai-driven-prd/SKILL.md) | Stakeholder request → AI-readable PRD with ACs and tasks | `docs/prd/prd-<slug>.md` | ≥ 13/15 |
-| 2 | [init-claude-project](../init-claude-project/SKILL.md) | Bootstrap CLAUDE.md and `docs/` from the actual stack | `CLAUDE.md`, `docs/README.md` | 5/5 |
-| 3 | [generate-dev-plan](../generate-dev-plan/SKILL.md) | One PRD requirement → checkbox plan of vertical slices | `docs/plans/<FR-N>.md` | 7/7 |
-| 4 | [declarative-design](../declarative-design/SKILL.md) | UI requirement → HTML + PNG pairs traceable to ACs | `docs/designs/<FR-N>-<slug>.{html,png}` | 6/6 |
-| 5 | [execute-plan](../execute-plan/SKILL.md) | Plan + designs → one-task-per-commit implementation + PR | Commits + PR description | 8/8 |
+| 1 | [ai-driven-prd](https://github.com/el-frontend/software-engineering-skills/blob/main/skills/ai-driven-prd/SKILL.md) | Stakeholder request → AI-readable PRD with ACs and tasks | `docs/prd/prd-<slug>.md` | ≥ 13/15 |
+| 2 | [init-claude-project](https://github.com/el-frontend/software-engineering-skills/blob/main/skills/init-claude-project/SKILL.md) | Bootstrap CLAUDE.md and `docs/` from the actual stack | `CLAUDE.md`, `docs/README.md` | 5/5 |
+| 3 | [generate-dev-plan](https://github.com/el-frontend/software-engineering-skills/blob/main/skills/generate-dev-plan/SKILL.md) | One PRD requirement → checkbox plan of vertical slices | `docs/plans/<FR-N>.md` | 7/7 |
+| 4 | [declarative-design](https://github.com/el-frontend/software-engineering-skills/blob/main/skills/declarative-design/SKILL.md) | UI requirement → HTML + PNG pairs traceable to ACs | `docs/designs/<FR-N>-<slug>.{html,png}` | 6/6 |
+| 5 | [execute-plan](https://github.com/el-frontend/software-engineering-skills/blob/main/skills/execute-plan/SKILL.md) | Plan + designs → one-task-per-commit implementation + PR | Commits + PR description | 8/8 |
 
 ## What NOT to do
 
@@ -168,7 +168,7 @@ The artifact paths are canonical because the downstream skills rely on them. Do 
 
 ## References
 
-- Source framework: [../../docs/framework.md](../../docs/framework.md)
-- Authoring conventions for this library: [../../CLAUDE.md](../../CLAUDE.md)
-- Skill SKILL.md files: [ai-driven-prd](../ai-driven-prd/SKILL.md), [init-claude-project](../init-claude-project/SKILL.md), [generate-dev-plan](../generate-dev-plan/SKILL.md), [declarative-design](../declarative-design/SKILL.md), [execute-plan](../execute-plan/SKILL.md)
+- Source framework: [AI Development Framework V2](https://github.com/el-frontend/software-engineering-skills/blob/main/docs/framework.md)
+- Authoring conventions for this library: [Library authoring conventions](https://github.com/el-frontend/software-engineering-skills/blob/main/CLAUDE.md)
+- Skill SKILL.md files: [ai-driven-prd](https://github.com/el-frontend/software-engineering-skills/blob/main/skills/ai-driven-prd/SKILL.md), [init-claude-project](https://github.com/el-frontend/software-engineering-skills/blob/main/skills/init-claude-project/SKILL.md), [generate-dev-plan](https://github.com/el-frontend/software-engineering-skills/blob/main/skills/generate-dev-plan/SKILL.md), [declarative-design](https://github.com/el-frontend/software-engineering-skills/blob/main/skills/declarative-design/SKILL.md), [execute-plan](https://github.com/el-frontend/software-engineering-skills/blob/main/skills/execute-plan/SKILL.md)
 - Anthropic agent-skills overview: https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview

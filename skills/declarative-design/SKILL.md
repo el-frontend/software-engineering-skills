@@ -5,7 +5,7 @@ description: Use when the user wants to bring UI designs into a project for a PR
 
 # Declarative Design
 
-Bring UI designs into a project tied to a PRD requirement. Implements **Phase 4** of the [AI Development Framework V2](../../docs/framework.md).
+Bring UI designs into a project tied to a PRD requirement. Implements **Phase 4** of the [AI Development Framework V2](https://github.com/el-frontend/software-engineering-skills/blob/main/docs/framework.md).
 
 ## Core principle
 
@@ -64,5 +64,5 @@ See [references/anti-patterns.md](references/anti-patterns.md). Top three to wat
 - 6-point handoff checklist: [references/checklist.md](references/checklist.md)
 - Anti-patterns and remedies: [references/anti-patterns.md](references/anti-patterns.md)
 - Naming convention details: [references/naming.md](references/naming.md)
-- Source framework: [../../docs/framework.md](../../docs/framework.md)
+- Source framework: [AI Development Framework V2](https://github.com/el-frontend/software-engineering-skills/blob/main/docs/framework.md)
 - Tooling: [Stitch](https://stitch.withgoogle.com/) — Google's vibe-design tool. [Claude Design](https://claude.com/) — Anthropic's design tool.

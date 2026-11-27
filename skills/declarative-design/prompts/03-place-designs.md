@@ -74,7 +74,7 @@ Score against [`references/checklist.md`](../references/checklist.md). All 6 ite
 
 ### Step 7: Suggest next step
 
-> *Designs placed. Next: run `skills/generate-dev-plan/` (if no plan yet) or `skills/execute-plan/` (if a plan exists) to start implementation.*
+> *Designs placed. Next: run `generate-dev-plan` (if no plan yet) or `execute-plan` (if a plan exists) to start implementation.*
 
 ## Anti-patterns (forbidden)
 

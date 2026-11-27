@@ -18,4 +18,4 @@ Report which items failed and the exact fix needed. Examples:
 - ❌ Item 2 (`pnpm build` listed but `package.json` has no `build` script) → "Remove the build line, or add the script in `package.json` first."
 - ❌ Item 5 (`⚠️ NEEDS INPUT: code style` still in CLAUDE.md) → "Resolve with the user or delete the line if it's not load-bearing."
 
-Do not let the user proceed to Phase 1 of the framework (`skills/ai-driven-prd/`) until all 5 pass.
+Do not let the user proceed to Phase 1 of the framework (`ai-driven-prd`) until all 5 pass.

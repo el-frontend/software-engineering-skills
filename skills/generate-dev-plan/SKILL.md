@@ -5,7 +5,7 @@ description: Use when the user wants to turn a PRD requirement (FR-N or similar 
 
 # Generate Dev Plan
 
-Turn a PRD requirement into a checkbox-tracked development plan. Implements **Phase 3** of the [AI Development Framework V2](../../docs/framework.md).
+Turn a PRD requirement into a checkbox-tracked development plan. Implements **Phase 3** of the [AI Development Framework V2](https://github.com/el-frontend/software-engineering-skills/blob/main/docs/framework.md).
 
 ## Core principle
 
@@ -65,5 +65,5 @@ See [references/anti-patterns.md](references/anti-patterns.md). Top three:
 - Phase prompts: [prompts/01-locate-requirement.md](prompts/01-locate-requirement.md), [prompts/02-investigate.md](prompts/02-investigate.md), [prompts/03-write-plan.md](prompts/03-write-plan.md)
 - 7-point quality checklist: [references/checklist.md](references/checklist.md)
 - Anti-patterns: [references/anti-patterns.md](references/anti-patterns.md)
-- Source framework: [../../docs/framework.md](../../docs/framework.md)
-- Upstream PRD format: [../ai-driven-prd/SKILL.md](../ai-driven-prd/SKILL.md)
+- Source framework: [AI Development Framework V2](https://github.com/el-frontend/software-engineering-skills/blob/main/docs/framework.md)
+- Upstream PRD format: [`ai-driven-prd`](https://github.com/el-frontend/software-engineering-skills/blob/main/skills/ai-driven-prd/SKILL.md)

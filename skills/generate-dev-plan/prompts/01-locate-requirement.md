@@ -16,7 +16,7 @@ You are locating the PRD requirement the user wants to plan against and producin
 1. List `docs/prd/`.
 2. If only one PRD file exists, use it.
 3. If multiple exist, prefer the highest version (e.g. `prd-v0.3.md` > `prd-v0.2.md`) unless the user specifies otherwise.
-4. If none exist, STOP. Tell the user: *"No PRD found in docs/prd/. Run `skills/ai-driven-prd/` first to produce one."*
+4. If none exist, STOP. Tell the user: *"No PRD found in docs/prd/. Run `ai-driven-prd` first to produce one."*
 
 ### Step 2: Find the requirement in the PRD
 

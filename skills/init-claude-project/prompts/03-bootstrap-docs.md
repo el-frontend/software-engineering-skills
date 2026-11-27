@@ -38,7 +38,7 @@ The `docs/README.md` is a verbatim copy of `templates/docs-readme.md.tmpl` — n
 
 Edit the `CLAUDE.md` written in Phase 2 to add — under the existing `## Imports` section — only the imports that point to files that **actually exist**:
 
-- ✅ `@docs/framework.md` (added in Phase 2 already, leave as-is)
+- ✅ Keep an existing `@docs/framework.md` import only if that file exists in the target repository
 - ❌ Do NOT add `@docs/architecture.md` unless you actually created it
 - ❌ Do NOT add `@docs/prd/...` — those are per-feature and shouldn't auto-import
 
@@ -58,7 +58,7 @@ If any item fails, return the failures to the user with the specific fix needed.
 
 ### Step 5: Suggest next step
 
-Suggest the user run [`skills/ai-driven-prd/`](../../ai-driven-prd/SKILL.md) next to produce the first PRD into `docs/prd/`. This is Phase 1 of the framework — it follows naturally from Phase 2.
+Suggest the user run [`ai-driven-prd`](https://github.com/el-frontend/software-engineering-skills/blob/main/skills/ai-driven-prd/SKILL.md) next to produce the first PRD into `docs/prd/`. This is Phase 1 of the framework — it follows naturally from Phase 2.
 
 ## Anti-patterns (forbidden)
 

@@ -5,7 +5,7 @@ description: Use when the user wants to bootstrap a target codebase for AI-drive
 
 # Init Claude Project
 
-Bootstraps a target codebase for AI-driven development. Implements **Phase 2** of the [AI Development Framework V2](../../docs/framework.md): turning a fresh or existing project into one Claude can work in productively, by adding a stack-grounded `CLAUDE.md` and a `docs/` skeleton.
+Bootstraps a target codebase for AI-driven development. Implements **Phase 2** of the [AI Development Framework V2](https://github.com/el-frontend/software-engineering-skills/blob/main/docs/framework.md): turning a fresh or existing project into one Claude can work in productively, by adding a stack-grounded `CLAUDE.md` and a `docs/` skeleton.
 
 ## Core principle
 
@@ -68,4 +68,4 @@ See [references/anti-patterns.md](references/anti-patterns.md). Top four to watc
 - Handoff checklist: [references/checklist.md](references/checklist.md)
 - Anti-patterns and remedies: [references/anti-patterns.md](references/anti-patterns.md)
 - Conventional commits + plan format: [references/conventions.md](references/conventions.md)
-- Source framework: [../../docs/framework.md](../../docs/framework.md)
+- Source framework: [AI Development Framework V2](https://github.com/el-frontend/software-engineering-skills/blob/main/docs/framework.md)

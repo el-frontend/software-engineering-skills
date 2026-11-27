@@ -20,7 +20,7 @@ Read `docs/plans/<FR-N>.md` cover-to-cover. Extract:
 - The "Open risks" section — known traps.
 - The "Done when" criteria.
 
-If any task line is missing a sub-ID, AC reference, file list, or test reference, STOP. The plan isn't ready — return to `skills/generate-dev-plan/`.
+If any task line is missing a sub-ID, AC reference, file list, or test reference, STOP. The plan isn't ready — return to `generate-dev-plan`.
 
 ### Step 2: Read the upstream context
 

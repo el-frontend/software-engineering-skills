@@ -67,7 +67,7 @@ Write `docs/plans/<FR-N>.md`. Then:
 
 > *Plan ready at `docs/plans/<FR-N>.md` — execute now / refine `<task>` / abort*
 
-Suggest the user run `skills/execute-plan/` next (Phase 5 of the framework) to drive implementation against this plan.
+Suggest the user run `execute-plan` next (Phase 5 of the framework) to drive implementation against this plan.
 
 ## Anti-patterns (forbidden)
 

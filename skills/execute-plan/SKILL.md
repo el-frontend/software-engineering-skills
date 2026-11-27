@@ -5,7 +5,7 @@ description: Use when the user wants to implement a development plan from docs/p
 
 # Execute Plan
 
-Drive the implementation of a checkbox plan into a shipped PR. Implements **Phase 5** of the [AI Development Framework V2](../../docs/framework.md) — the final phase, where everything from Phases 1–4 (PRD, project setup, plan, designs) gets turned into code.
+Drive the implementation of a checkbox plan into a shipped PR. Implements **Phase 5** of the [AI Development Framework V2](https://github.com/el-frontend/software-engineering-skills/blob/main/docs/framework.md) — the final phase, where everything from Phases 1–4 (PRD, project setup, plan, designs) gets turned into code.
 
 ## Core principle
 
@@ -16,8 +16,8 @@ The plan is the contract. If you find yourself wanting to do something the plan 
 ## When to use
 
 - Plan exists at `docs/plans/<FR-N>.md`, all ACs traced, designs in `docs/designs/` (if UI) → start at **Phase 1**.
-- Plan exists but ambiguity remains (`⚠️` markers, unresolved deps) → STOP. Run `skills/generate-dev-plan/` Phase 2 first.
-- No plan exists → STOP. Run `skills/generate-dev-plan/` first.
+- Plan exists but ambiguity remains (`⚠️` markers, unresolved deps) → STOP. Run `generate-dev-plan` Phase 2 first.
+- No plan exists → STOP. Run `generate-dev-plan` first.
 
 Skip for: ad-hoc bug fixes (just fix it), single-file refactors, anything < 50 LoC.
 
@@ -66,5 +66,5 @@ See [references/anti-patterns.md](references/anti-patterns.md) for full failure-
 - Per-task execution scaffold: [templates/task-execution.md.tmpl](templates/task-execution.md.tmpl)
 - 8-point handoff checklist: [references/checklist.md](references/checklist.md)
 - Anti-patterns and recovery moves: [references/anti-patterns.md](references/anti-patterns.md)
-- Source framework: [../../docs/framework.md](../../docs/framework.md)
-- Upstream skills: [`generate-dev-plan`](../generate-dev-plan/SKILL.md), [`declarative-design`](../declarative-design/SKILL.md)
+- Source framework: [AI Development Framework V2](https://github.com/el-frontend/software-engineering-skills/blob/main/docs/framework.md)
+- Upstream skills: [`generate-dev-plan`](https://github.com/el-frontend/software-engineering-skills/blob/main/skills/generate-dev-plan/SKILL.md), [`declarative-design`](https://github.com/el-frontend/software-engineering-skills/blob/main/skills/declarative-design/SKILL.md)
