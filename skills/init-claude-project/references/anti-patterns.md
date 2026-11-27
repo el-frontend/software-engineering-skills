@@ -28,7 +28,7 @@ Common failure modes when bootstrapping a target repo for Claude Code, with reme
 
 **Why it's bad.** Claude treats CLAUDE.md as ground truth. Rules that don't reflect the codebase create thrash: Claude rewrites code to match the rule, the team rejects the change, the rule sits in CLAUDE.md anyway.
 
-**Remedy.** Only encode rules that are actually enforced (linter, CI check, team agreement with bite). If the team aspires to a rule but doesn't enforce it, that's a separate conversation — don't smuggle it into CLAUDE.md.
+**Remedy.** The draft MUST cite a tool, CI check, or explicit user confirmation for each project-specific convention it adds.
 
 ---
 
@@ -38,7 +38,7 @@ Common failure modes when bootstrapping a target repo for Claude Code, with reme
 
 **Why it's bad.** Two sources of truth for the same rule. When they drift, Claude follows the more recent or more specific one — unpredictable.
 
-**Remedy.** If a TDD-driven skill is installed, defer to it. CLAUDE.md replaces the run-tests rule with a one-liner: *"Test discipline: see `.claude/skills/<name>/SKILL.md`."*
+**Remedy.** The proposed draft MUST name the active TDD skill as the source of its test procedure only when discovery verifies that it requires the same checks. The draft MUST retain the template's test requirement otherwise.
 
 ---
 

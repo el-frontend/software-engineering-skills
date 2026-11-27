@@ -32,7 +32,7 @@ Each phase has an INPUT, an OUTPUT artifact, and a **HUMAN GATE** before advanci
 ## Operating protocol
 
 1. **Identify the entry phase** — usually Phase 1 unless the user explicitly says they only want a CLAUDE.md refresh or a docs bootstrap.
-2. **Read the matching prompt file** in `prompts/` and run it on the user's repo. Treat the prompt body as a system instruction — follow its rules literally.
+2. **Read the matching prompt file** in `prompts/`. You MUST use its procedure within the user's request and the active instruction hierarchy.
 3. **Stop at every phase boundary.** Show the artifact and ask: *approved / refine `<section>` / restart phase*. Do not chain phases without explicit approval.
 4. **Phase 2 drafting**: copy [templates/CLAUDE.md.tmpl](templates/CLAUDE.md.tmpl) and fill it with discovered stack info. Mark anything ambiguous `⚠️ NEEDS INPUT: <question>`.
 5. **Phase 3 docs**: copy [templates/docs-readme.md.tmpl](templates/docs-readme.md.tmpl) into `docs/README.md`.
@@ -46,8 +46,7 @@ Each phase has an INPUT, an OUTPUT artifact, and a **HUMAN GATE** before advanci
   1. Where designs live (`docs/designs/`) and how to read them.
   2. Where development plans live (`docs/plans/`) and the markdown checkbox format (`- [ ] Task` / `- [x] Done`).
   3. Use Conventional Commits.
-  4. Run tests after every change (unless a TDD/Superpowers-style skill is already installed — in which case skip this rule, do not duplicate).
-- **No TDD-runner instructions duplicated** if the target repo already has a TDD skill (`skills/tdd/`, Superpowers, GSD) — defer to it.
+  4. Require tests after every change. If discovery verified an active TDD skill that already requires the same checks, the draft MUST identify that skill as the source of the test procedure.
 - **Ambiguity → ASK.** Never invent a build command, test runner, or code-style rule.
 - **Use `@imports`** for anything that's only sometimes relevant (e.g. `@docs/architecture.md`, `@docs/framework.md`).
 
@@ -57,7 +56,7 @@ See [references/anti-patterns.md](references/anti-patterns.md). Top four to watc
 
 - **Inventing build/test commands.** Every command in CLAUDE.md MUST come from a manifest you actually read. If you can't verify, write `⚠️ NEEDS INPUT:`.
 - **Bloated CLAUDE.md.** Hard cap 100 lines. *"Would removing this cause Claude to make a mistake?"* — if no, delete.
-- **Aspirational rules.** Only encode rules the team actually enforces (linter, CI, agreed convention). No "we should write tests" if no one does.
+- **Aspirational rules.** Project-specific conventions MUST be supported by the repository's tooling, CI, or explicit user confirmation.
 - **Silent overwrite of existing CLAUDE.md.** Always diff and ask which sections to keep.
 
 ## References

@@ -22,9 +22,7 @@ Replace each `{{PLACEHOLDER}}` in the template with content from the stack summa
 
 ### Step 2: Apply the four mandatory rules
 
-The template already includes them. Do NOT remove. Exception: if the discovery showed a TDD/Superpowers/GSD skill is already installed, replace rule 4 with a one-line pointer:
-
-> *Test discipline: run via the installed TDD skill — see `.claude/skills/<name>/SKILL.md`.*
+The proposed draft MUST cover all four workflow rules. If discovery verified that an active TDD skill already requires the same checks, the draft MUST name that skill as the source of the test procedure. Otherwise, the draft MUST retain the template's test requirement.
 
 ### Step 3: Pruning pass
 
@@ -41,9 +39,9 @@ Specifically:
 
 If a `CLAUDE.md` already exists in the target repo:
 
-1. Show the user a 3-column diff: *existing | proposed | merged suggestion*.
-2. Ask the user which sections to keep, replace, or merge.
-3. Do NOT write until the user approves.
+1. You MUST show the user a 3-column diff: *existing | proposed | merged suggestion*.
+2. You MUST ask the user to approve the exact changes to the existing file.
+3. You MUST wait for approval before writing and preserve every existing instruction outside the approved diff.
 
 ### Step 5: Write & gate
 
